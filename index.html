@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+             <h3 class="logo">Prachi Raval</h3>
+             <input type="checkbox" id="menu-toggle">
+             <label for="menu-toggle" class="menu-icon">
+                 <i class="fa-solid fa-bars"></i>
+             </label>
+               <ul class="nav-links">
+                <li><a href="index.html" class="Home">Home</a></li>
+                <li><a href="about.html" class="About">About</a></li>
+                <li><a href="contact.html" class="Contact">Contact Me</a></li>
+               </ul>
+        </nav>
+    </header>
+    <main>
+        <img src="MyPhoto.jpg" height="200px" class="photo">
+        <div class="content">
+            <p class="intro">👋 Hello, I am <span class="name">Prachi Raval</span>. I am a passionate</p>
+           <h1 class="role"><span id="element">Web Developer</span></h1>
+            <p class="desc">I'm keen on developing, designing, and crafting responsive, user-friendly websites that combine functionality and creative elegance to deliver a seamless digital experience.</p>
+            <button class="resume" id="Resume">Resume</button>
+        </div>
+    </main>
+    <footer class="footer">
+        <a href="https://www.linkedin.com/in/prachi-raval-b8868b36a"><i class="fa-brands fa-linkedin-in" id="Linkedin"></i></a>
+        <a href="https://github.com/2202031000169"><i class="fa-brands fa-github" id="Github"></i></a>
+        <a href="mailto:iravalps@gmail.com"><i class="fa-solid fa-envelope" id="Email"></i></a>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+    var typed = new Typed('#element', {
+      strings: ['Web Developer', 'Web Designer', 'Software Developer'],
+      typeSpeed: 50,
+    });
+  </script>
+  <script src="index.js"></script>
+</body>
+</html>
